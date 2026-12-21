@@ -4,86 +4,62 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MARCIO VELO | Sua conexão com o futuro</title>
+<title>MARCIO VELO - Sua conexão com o futuro</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{
+  background:#050914;color:white;
   font-family:Arial,sans-serif;
-  background:#050914;
-  color:white;
 }
 header{
-  padding:22px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  background:#091426;
-  border-bottom:1px solid #087cff;
-  flex-wrap:wrap;
-  gap:12px;
+  background:#091426;padding:18px;
+  display:flex;justify-content:space-between;
+  align-items:center;flex-wrap:wrap;gap:15px;
+  border-bottom:1px solid #168bff;
 }
-.logo{
-  display:flex;
-  align-items:center;
-  gap:10px;
-  font-size:21px;
-  font-weight:bold;
-  color:#38aaff;
+.logo{display:flex;align-items:center;gap:10px;
+font-size:21px;font-weight:bold;color:#38aaff}
+.logo-icon{
+  background:#087cff;width:42px;height:42px;
+  display:grid;place-items:center;border-radius:10px;
+  font-size:25px;box-shadow:0 0 20px #087cff;
 }
-.icon{
-  width:40px;height:40px;
-  background:#087cff;
-  display:grid;place-items:center;
-  color:white;font-size:25px;
-  border-radius:9px;
-  box-shadow:0 0 18px #087cff;
-}
-nav a{
-  color:white;text-decoration:none;
-  margin:8px;font-size:14px;
-}
+nav a{color:white;text-decoration:none;margin:7px;font-size:14px}
 nav a:hover{color:#38aaff}
 .hero{
-  text-align:center;
-  padding:90px 20px;
+  text-align:center;padding:85px 20px;
   background:radial-gradient(ellipse,#103b70,#050914 70%);
 }
 .hero h1{
-  font-size:clamp(35px,7vw,65px);
-  color:#39aaff;
-  text-shadow:0 0 25px #087cff;
+  font-size:clamp(38px,8vw,70px);
+  color:#38aaff;text-shadow:0 0 25px #087cff;
 }
-.hero p{margin:20px auto;max-width:550px;line-height:1.7}
-.btn{
-  display:inline-block;
-  padding:14px 25px;
-  background:#087cff;
-  color:white;
-  text-decoration:none;
-  border-radius:9px;
-  margin:10px;
-  font-weight:bold;
-  box-shadow:0 0 18px #087cff66;
-}
+.hero p{margin:18px auto;line-height:1.7}
 section{padding:55px 20px;text-align:center}
-h2{color:#38aaff;margin-bottom:25px;font-size:30px}
+h2{color:#38aaff;font-size:30px;margin-bottom:30px}
 .cards{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:20px;max-width:1000px;margin:auto;
+  max-width:1050px;margin:auto;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
 }
 .card{
-  padding:27px 20px;
-  background:#0b172a;
-  border:1px solid #1269b9;
-  border-radius:15px;
+  padding:28px 20px;background:#0b172a;
+  border:1px solid #1269b9;border-radius:16px;
   box-shadow:0 0 15px #087cff20;
 }
 .card h3{color:#38aaff;font-size:23px;margin-bottom:15px}
-.card p{line-height:1.8;color:#cbd8e8}
-.price{font-size:28px;color:white;margin:18px}
+.card p{line-height:1.8;color:#d1deed}
+.price{font-size:29px;margin:18px;color:white;font-weight:bold}
 .highlight{border-color:#38aaff;box-shadow:0 0 22px #087cff55}
+.btn{
+  display:inline-block;padding:14px 22px;
+  background:#087cff;color:white;border:0;
+  border-radius:9px;text-decoration:none;
+  margin:8px;font-weight:bold;cursor:pointer;
+}
+.btn:hover{background:#2696ff;transform:scale(1.03)}
 .products{background:#081324}
+.message{color:#54dca2;margin-top:15px;font-weight:bold}
 footer{
   text-align:center;padding:30px;
   background:#030711;color:#9aabc2;
@@ -95,7 +71,7 @@ footer{
 
 <header>
   <div class="logo">
-    <div class="icon">M</div>
+    <div class="logo-icon">M</div>
     MARCIO VELO
   </div>
   <nav>
@@ -106,30 +82,31 @@ footer{
   </nav>
 </header>
 
-<main>
 <section class="hero" id="inicio">
   <h1>MARCIO VELO</h1>
-  <p>Sua conexão com o futuro!</p>
-  <p>Uma nova experiência em tecnologia, conectividade e inovação.</p>
-  <a class="btn" href="#planos">Conhecer planos</a>
-  <a class="btn" href="#produtos">Explorar produtos</a>
+  <p>SUA CONEXÃO COM O FUTURO!</p>
+  <p>Tecnologia, internet e inovação em um só lugar.</p>
+  <a class="btn" href="#planos">CONHECER PLANOS</a>
+  <a class="btn" href="#produtos">VER PRODUTOS</a>
 </section>
 
 <section id="planos">
-  <h2>Nossos planos</h2>
+  <h2>PLANOS DE INTERNET</h2>
   <div class="cards">
     <div class="card">
       <h3>FREE</h3>
       <p>5 GB por dia</p>
-      <div class="price">Grátis</div>
-      <p>Seu começo no mundo MARCIO VELO.</p>
+      <div class="price">GRÁTIS</div>
+      <p>Plano gratuito conceitual.</p>
     </div>
+
     <div class="card">
       <h3>PLUS</h3>
       <p>65 GB</p>
       <div class="price">PLUS</div>
-      <p>Mais conectividade para seu dia.</p>
+      <p>Mais conectividade para você.</p>
     </div>
+
     <div class="card highlight">
       <h3>ULTRA</h3>
       <p>100 GB</p>
@@ -140,34 +117,60 @@ footer{
 </section>
 
 <section class="products" id="produtos">
-  <h2>Produtos e tecnologia</h2>
+  <h2>LOJA MARCIO VELO</h2>
   <div class="cards">
-    <div class="card">
-      <h3>Chip MARCIO VELO</h3>
-      <p>Conectividade móvel 4G e 5G.</p>
+
+    <div class="card highlight">
+      <h3>CHIP MARCIO VELO</h3>
+      <p>Seu chip MARCIO VELO!</p>
+      <div class="price">GRÁTIS</div>
+      <button class="btn" onclick="pedirChip()">
+        QUERO MEU CHIP GRÁTIS
+      </button>
+      <p class="message" id="mensagemChip"></p>
     </div>
+
     <div class="card">
       <h3>eSIM</h3>
-      <p>Conexão digital para dispositivos compatíveis.</p>
+      <p>Conceito de conectividade digital.</p>
+      <div class="price">eSIM</div>
+      <button class="btn" onclick="mostrar('eSIM')">
+        CONHECER
+      </button>
     </div>
+
     <div class="card">
       <h3>MARCIO VELO OS</h3>
-      <p>Um conceito de sistema operacional para o futuro.</p>
+      <p>Um sistema operacional para o futuro.</p>
+      <div class="price">OS</div>
+      <button class="btn" onclick="mostrar('MARCIO VELO OS')">
+        EXPLORAR
+      </button>
     </div>
+
   </div>
 </section>
 
 <section id="sobre">
-  <h2>O futuro começa aqui</h2>
+  <h2>O FUTURO COMEÇA AQUI</h2>
   <p>Bem-vindo ao universo MARCIO VELO.</p>
-  <p>Tecnologia, internet e inovação em um só lugar.</p>
+  <p>Tecnologia, conectividade e inovação.</p>
 </section>
-</main>
 
 <footer>
   <p>© 2026 MARCIO VELO</p>
   <p>Sua conexão com o futuro!</p>
 </footer>
+
+<script>
+function pedirChip(){
+  document.getElementById("mensagemChip").textContent =
+  "🎉 Você selecionou o CHIP MARCIO VELO GRÁTIS! Esta é uma demonstração. Pedidos e entregas ainda não estão disponíveis.";
+}
+function mostrar(produto){
+  alert(produto + " — Novidades em breve!");
+}
+</script>
 
 </body>
 </html>
