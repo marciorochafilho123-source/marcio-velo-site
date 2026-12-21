@@ -4,272 +4,159 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MARCIO VELO | Sua conexão com o futuro</title>
-
+<title>MARCIO VELO</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{
- background:#050914;color:white;
- font-family:Arial,sans-serif;
-}
-header{
- background:#091426;padding:16px;
- display:flex;justify-content:space-between;
- align-items:center;flex-wrap:wrap;gap:12px;
- border-bottom:1px solid #168bff;
-}
-.logo{display:flex;align-items:center;gap:10px;
- font-size:21px;font-weight:bold;color:#38aaff}
-.logo-icon{
- background:#087cff;width:42px;height:42px;
- display:grid;place-items:center;border-radius:10px;
- font-size:25px;box-shadow:0 0 20px #087cff;
-}
+body{background:#050914;color:white;font-family:Arial,sans-serif}
+header{background:#091426;padding:16px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;border-bottom:1px solid #168bff}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:bold;color:#38aaff}
+.logo-icon{background:#087cff;width:42px;height:42px;display:grid;place-items:center;border-radius:10px;font-size:25px;box-shadow:0 0 20px #087cff}
 nav a{color:white;text-decoration:none;margin:7px}
 nav a:hover{color:#38aaff}
-.hero{
- text-align:center;padding:80px 20px;
- background:radial-gradient(ellipse,#103b70,#050914 70%);
-}
-.hero h1{
- font-size:clamp(38px,8vw,70px);
- color:#38aaff;text-shadow:0 0 25px #087cff;
-}
+.hero{text-align:center;padding:80px 20px;background:radial-gradient(ellipse,#103b70,#050914 70%)}
+.hero h1{font-size:clamp(38px,8vw,70px);color:#38aaff;text-shadow:0 0 25px #087cff}
 .hero p{margin:18px auto;line-height:1.7}
 section{padding:55px 20px;text-align:center}
 h2{color:#38aaff;font-size:30px;margin-bottom:30px}
-.cards{
- max-width:1100px;margin:auto;
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
- gap:20px;
-}
-.card{
- padding:28px 20px;background:#0b172a;
- border:1px solid #1269b9;border-radius:16px;
- box-shadow:0 0 15px #087cff20;
-}
+.cards{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{padding:28px 20px;background:#0b172a;border:1px solid #1269b9;border-radius:16px;box-shadow:0 0 15px #087cff20}
 .card h3{color:#38aaff;font-size:23px;margin-bottom:15px}
 .card p{line-height:1.8;color:#d1deed}
 .price{font-size:27px;margin:18px;color:white;font-weight:bold}
 .highlight{border-color:#38aaff;box-shadow:0 0 22px #087cff55}
-.btn{
- display:inline-block;padding:14px 22px;
- background:#087cff;color:white;border:0;
- border-radius:9px;text-decoration:none;
- margin:8px;font-weight:bold;cursor:pointer;
-}
+.btn{display:inline-block;padding:14px 22px;background:#087cff;color:white;border:0;border-radius:9px;text-decoration:none;margin:8px;font-weight:bold;cursor:pointer}
 .btn:hover{background:#2696ff}
 .products{background:#081324}
-.message{color:#54dca2;margin-top:15px;font-weight:bold}
-.status{color:#38aaff;margin:15px}
-footer{
- text-align:center;padding:30px;
- background:#030711;color:#9aabc2;
- border-top:1px solid #1269b9;
-}
+footer{text-align:center;padding:30px;background:#030711;color:#9aabc2;border-top:1px solid #1269b9}
 </style>
 </head>
-
 <body>
-
 <header>
- <div class="logo">
-  <div class="logo-icon">M</div>
-  MARCIO VELO
- </div>
- <nav>
-  <a href="#inicio">Início</a>
-  <a href="#planos">Planos</a>
-  <a href="#produtos">Produtos</a>
-  <a href="#sobre">Sobre</a>
- </nav>
+<div class="logo"><div class="logo-icon">M</div>MARCIO VELO</div>
+<nav>
+<a href="#inicio">Início</a>
+<a href="#planos">Planos</a>
+<a href="#produtos">Produtos</a>
+<a href="#sobre">Sobre</a>
+</nav>
 </header>
 
 <section class="hero" id="inicio">
- <h1>MARCIO VELO</h1>
- <p>SUA CONEXÃO COM O FUTURO!</p>
- <p>Tecnologia, internet e inovação em um só lugar.</p>
- <a class="btn" href="#planos">CONHECER PLANOS</a>
- <a class="btn" href="#produtos">VER PRODUTOS</a>
+<h1>MARCIO VELO</h1>
+<p>SUA CONEXÃO COM O FUTURO!</p>
+<p>Tecnologia, internet e inovação em um só lugar.</p>
+<a class="btn" href="#planos">CONHECER PLANOS</a>
+<a class="btn" href="#produtos">VER PRODUTOS</a>
 </section>
 
 <section id="planos">
- <h2>PLANOS DE INTERNET</h2>
- <p class="status" id="statusPlanos">Carregando planos...</p>
- <div class="cards" id="listaPlanos">
-  <div class="card"><h3>FREE</h3><p>5 GB por dia</p><div class="price">GRÁTIS</div></div>
-  <div class="card"><h3>PLUS</h3><p>65 GB</p><div class="price">PLUS</div></div>
-  <div class="card highlight"><h3>ULTRA</h3><p>100 GB</p><div class="price">ULTRA</div></div>
- </div>
+<h2>PLANOS DE INTERNET</h2>
+<div class="cards" id="listaPlanos">
+<div class="card"><h3>FREE</h3><p>5 GB por dia</p><div class="price">GRÁTIS</div></div>
+<div class="card"><h3>PLUS</h3><p>65 GB</p><div class="price">PLUS</div></div>
+<div class="card highlight"><h3>ULTRA</h3><p>100 GB</p><div class="price">ULTRA</div></div>
+</div>
 </section>
 
 <section class="products" id="produtos">
- <h2>LOJA MARCIO VELO</h2>
- <p class="status" id="statusProdutos">Carregando produtos...</p>
- <div class="cards" id="listaProdutos">
-  <div class="card highlight">
-   <h3>CHIP MARCIO VELO</h3>
-   <p>Seu chip MARCIO VELO!</p>
-   <div class="price">GRÁTIS</div>
-   <button class="btn" onclick="pedirChip()">QUERO MEU CHIP</button>
-   <p class="message" id="mensagemChip"></p>
-  </div>
-  <div class="card">
-   <h3>eSIM MARCIO VELO</h3>
-   <p>Conectividade digital.</p>
-   <div class="price">eSIM</div>
-  </div>
-  <div class="card">
-   <h3>MARCIO VELO OS</h3>
-   <p>Um sistema operacional para o futuro.</p>
-   <div class="price">OS</div>
-  </div>
- </div>
+<h2>LOJA MARCIO VELO</h2>
+<div class="cards" id="listaProdutos">
+<div class="card highlight">
+<h3>CHIP MARCIO VELO</h3>
+<p>Seu chip MARCIO VELO!</p>
+<div class="price">GRÁTIS</div>
+<button class="btn" onclick="pedirChip()">QUERO MEU CHIP</button>
+</div>
+<div class="card"><h3>eSIM MARCIO VELO</h3><p>Conectividade digital.</p><div class="price">eSIM</div></div>
+<div class="card"><h3>MARCIO VELO OS</h3><p>Um sistema operacional para o futuro.</p><div class="price">OS</div></div>
+</div>
 </section>
 
 <section id="sobre">
- <h2>O FUTURO COMEÇA AQUI</h2>
- <p>Bem-vindo ao universo MARCIO VELO.</p>
- <p>Tecnologia, conectividade e inovação.</p>
+<h2>O FUTURO COMEÇA AQUI</h2>
+<p>Bem-vindo ao universo MARCIO VELO.</p>
+<p>Tecnologia, conectividade e inovação.</p>
 </section>
 
 <footer>
- <p>© 2026 MARCIO VELO</p>
- <p>Sua conexão com o futuro!</p>
+<p>© 2026 MARCIO VELO</p>
+<p>Sua conexão com o futuro!</p>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
 <script>
-const SUPABASE_URL = "https://aoagoelvvrerjiidznlp.supabase.co";
-const SUPABASE_KEY = "sb_publishable_DUyFnve83gAAYZ2862S6Dg_7YMUkrVI";
+const SUPABASE_URL="https://aoagoelvvrerjiidznlp.supabase.co";
+const SUPABASE_KEY="sb_publishable_DUyFnve83gAAYZ2862S6Dg_7YMUkrVI";
 
-const supabaseClient = window.supabase.createClient(
- SUPABASE_URL,
- SUPABASE_KEY
-);
+const supabaseClient=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 
 async function carregarPlanos(){
- const status = document.getElementById("statusPlanos");
- const lista = document.getElementById("listaPlanos");
+const {data,error}=await supabaseClient.from("plans")
+.select("code,name,daily_data_gb,monthly_price_brl,description")
+.eq("is_active",true);
 
- const {data,error} = await supabaseClient
-  .from("plans")
-  .select("code,name,daily_data_gb,monthly_price_brl,description")
-  .eq("is_active",true);
+if(error||!data||!data.length)return;
 
- if(error){
-  status.textContent = "Não foi possível carregar os planos.";
-  return;
- }
+const lista=document.getElementById("listaPlanos");
+lista.replaceChildren();
 
- if(!data || data.length===0){
-  status.textContent = "Nenhum plano disponível.";
-  return;
- }
-
- lista.replaceChildren();
-
- data.forEach(plano=>{
-  const card=document.createElement("div");
-  card.className="card"+(plano.code==="ultra"?" highlight":"");
-
-  const nome=document.createElement("h3");
-  nome.textContent=plano.name;
-
-  const dados=document.createElement("p");
-  dados.textContent=plano.daily_data_gb+" GB";
-
-  const preco=document.createElement("div");
-  preco.className="price";
-  preco.textContent=plano.monthly_price_brl==null
-   ? (plano.code==="free"?"GRÁTIS":plano.name)
-   : "R$ "+Number(plano.monthly_price_brl).toFixed(2);
-
-  const descricao=document.createElement("p");
-  descricao.textContent=plano.description||"Plano MARCIO VELO";
-
-  card.append(nome,dados,preco,descricao);
-  lista.appendChild(card);
- });
-
- status.textContent="Planos atualizados pelo banco de dados.";
+data.forEach(plano=>{
+const card=document.createElement("div");
+card.className="card"+(plano.code==="ultra"?" highlight":"");
+const nome=document.createElement("h3");
+nome.textContent=plano.name;
+const dados=document.createElement("p");
+dados.textContent=plano.daily_data_gb+" GB";
+const preco=document.createElement("div");
+preco.className="price";
+preco.textContent=plano.monthly_price_brl==null?(plano.code==="free"?"GRÁTIS":plano.name):"R$ "+Number(plano.monthly_price_brl).toFixed(2);
+const descricao=document.createElement("p");
+descricao.textContent=plano.description||"Plano MARCIO VELO";
+card.append(nome,dados,preco,descricao);
+lista.appendChild(card);
+});
 }
 
 async function carregarProdutos(){
- const status=document.getElementById("statusProdutos");
- const lista=document.getElementById("listaProdutos");
+const {data,error}=await supabaseClient.from("products")
+.select("slug,name,category,description,price_brl")
+.eq("is_active",true);
 
- const {data,error}=await supabaseClient
-  .from("products")
-  .select("slug,name,category,description,price_brl")
-  .eq("is_active",true);
+if(error||!data||!data.length)return;
 
- if(error){
-  status.textContent="Não foi possível carregar os produtos.";
-  return;
- }
+const lista=document.getElementById("listaProdutos");
+lista.replaceChildren();
 
- if(!data || data.length===0){
-  status.textContent="Nenhum produto disponível.";
-  return;
- }
+data.forEach(produto=>{
+const card=document.createElement("div");
+card.className="card"+(produto.slug==="chip-marcio-velo"?" highlight":"");
+const nome=document.createElement("h3");
+nome.textContent=produto.name;
+const descricao=document.createElement("p");
+descricao.textContent=produto.description||produto.category||"Produto MARCIO VELO";
+const preco=document.createElement("div");
+preco.className="price";
+preco.textContent=produto.price_brl==null?(produto.slug==="chip-marcio-velo"?"GRÁTIS":"EM BREVE"):"R$ "+Number(produto.price_brl).toFixed(2);
+card.append(nome,descricao,preco);
 
- lista.replaceChildren();
-
- data.forEach(produto=>{
-  const card=document.createElement("div");
-  card.className="card";
-
-  const nome=document.createElement("h3");
-  nome.textContent=produto.name;
-
-  const descricao=document.createElement("p");
-  descricao.textContent=produto.description||produto.category||"Produto MARCIO VELO";
-
-  const preco=document.createElement("div");
-  preco.className="price";
-  preco.textContent=produto.price_brl==null
-   ? "EM BREVE"
-   : "R$ "+Number(produto.price_brl).toFixed(2);
-
-  card.append(nome,descricao,preco);
-  lista.appendChild(card);
- });
-
- status.textContent="Produtos atualizados pelo banco de dados.";
+if(produto.slug==="chip-marcio-velo"){
+const botao=document.createElement("button");
+botao.className="btn";
+botao.textContent="QUERO MEU CHIP";
+botao.onclick=pedirChip;
+card.appendChild(botao);
+}
+lista.appendChild(card);
+});
 }
 
 async function pedirChip(){
- const mensagem=document.getElementById("mensagemChip");
- const botao=document.querySelector("#produtos .highlight .btn");
-
- mensagem.textContent="Registrando sua solicitação...";
- botao.disabled=true;
-
- const {error}=await supabaseClient
-  .from("chip_interests")
-  .insert([{product:"CHIP MARCIO VELO"}]);
-
- botao.disabled=false;
-
- if(error){
-  mensagem.textContent="Não foi possível registrar. Tente novamente.";
-  console.error(error);
-  return;
- }
-
- mensagem.textContent="Solicitação registrada com sucesso!";
-}
-
-function mostrar(produto){
- alert(produto+" — Novidades em breve!");
+await supabaseClient.from("chip_interests")
+.insert([{product:"CHIP MARCIO VELO"}]);
 }
 
 carregarPlanos();
 carregarProdutos();
 </script>
-
 </body>
 </html>
